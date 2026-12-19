@@ -993,3 +993,101 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: krasota-i-blazhenstvo */
+/* КРАСОТА И БЛАЖЕНСТВО — «Тишина и дыхание»: центрированная спа-вёрстка, арки, воздух */
+body.site-krasota-i-blazhenstvo{--radius:34px;--accent-deep:#8F4A52}
+body.site-krasota-i-blazhenstvo{background:linear-gradient(180deg,#FAF3EF 0%,#F8ECE7 42%,#FAF3EF 100%)}
+
+/* шапка */
+body.site-krasota-i-blazhenstvo .site-header.is-scrolled{background:rgba(250,243,239,.88);box-shadow:none;border-bottom:1px solid var(--line)}
+body.site-krasota-i-blazhenstvo .nav a{border-radius:0}
+
+/* секции: больше воздуха, всё по центру */
+body.site-krasota-i-blazhenstvo .section{padding:clamp(78px,10vw,142px) 0}
+body.site-krasota-i-blazhenstvo .sec-head{max-width:860px;margin:0 auto clamp(34px,4.4vw,60px);text-align:center}
+body.site-krasota-i-blazhenstvo .sec-head--split{display:block}
+body.site-krasota-i-blazhenstvo .sec-head--split .section-lead{margin:18px auto 0}
+body.site-krasota-i-blazhenstvo .eyebrow{justify-content:center;letter-spacing:.28em;color:var(--accent-deep)}
+body.site-krasota-i-blazhenstvo .section-title{font-weight:500;font-size:clamp(2.25rem,4.9vw,4.1rem);line-height:1.02;letter-spacing:-.01em}
+body.site-krasota-i-blazhenstvo .section-lead{font-size:clamp(1rem,1.12vw,1.1rem);line-height:1.75}
+
+/* герой-спа: чуть больше воздуха между арками */
+body.site-krasota-i-blazhenstvo .hero--spa .hero-visual{gap:clamp(12px,1.8vw,26px)}
+
+/* о студии: арочные фото и мягкие карточки */
+body.site-krasota-i-blazhenstvo .about-grid{gap:clamp(32px,6vw,92px)}
+body.site-krasota-i-blazhenstvo .am-main{border-radius:240px 240px 30px 30px;overflow:hidden}
+body.site-krasota-i-blazhenstvo .am-sm{border-radius:22px}
+body.site-krasota-i-blazhenstvo .am-tag{font-family:var(--font-script);font-size:28px}
+
+/* бегущая строка — медленная курсивная лента */
+body.site-krasota-i-blazhenstvo .marquee{padding:38px 0}
+body.site-krasota-i-blazhenstvo .mq-t{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:clamp(2.5rem,5.4vw,4.9rem);letter-spacing:-.005em}
+body.site-krasota-i-blazhenstvo .mq-t--it{color:var(--accent-deep)}
+body.site-krasota-i-blazhenstvo .mq-t--out{-webkit-text-stroke:1px var(--accent-deep);opacity:.85;font-style:italic}
+body.site-krasota-i-blazhenstvo .mq-t--script{font-family:var(--font-script);font-style:normal;color:var(--accent-deep);font-size:clamp(2.8rem,6.4vw,5.6rem)}
+body.site-krasota-i-blazhenstvo .mq-chip{width:clamp(46px,5.2vw,78px);aspect-ratio:1;border:1px solid var(--line-strong);border-radius:50%;box-shadow:0 16px 30px -22px rgba(47,27,33,.4)}
+body.site-krasota-i-blazhenstvo .mq-star{opacity:.55;animation-duration:20s}
+body.site-krasota-i-blazhenstvo .mq-track{animation-duration:64s}
+body.site-krasota-i-blazhenstvo .mq-row--rev .mq-track{animation-duration:78s}
+body.site-krasota-i-blazhenstvo .mq-row--fast .mq-track{animation-duration:54s}
+
+/* услуги — мягкая спа-карточка */
+body.site-krasota-i-blazhenstvo .services .container{position:relative;z-index:1}
+body.site-krasota-i-blazhenstvo #services::before{content:"блаженство";position:absolute;right:0;top:14px;font-family:var(--font-script);font-size:clamp(5.5rem,15vw,13rem);line-height:1;color:rgba(212,151,147,.13);pointer-events:none;z-index:0;white-space:nowrap}
+body.site-krasota-i-blazhenstvo .services-top{justify-content:center}
+body.site-krasota-i-blazhenstvo .tabs{justify-content:center}
+body.site-krasota-i-blazhenstvo .tab{padding:11px 22px;border:1px solid var(--line-strong);background:rgba(255,250,247,.45);font-weight:600}
+body.site-krasota-i-blazhenstvo .tab:hover{border-color:var(--accent);color:var(--accent-deep)}
+body.site-krasota-i-blazhenstvo .tab.is-active{background:var(--accent-deep);border-color:var(--accent-deep);color:#FBF0ED}
+body.site-krasota-i-blazhenstvo .price-panel.is-active{display:block;background:rgba(255,250,247,.68);border:1px solid var(--line);border-radius:36px;padding:clamp(22px,3vw,46px)}
+body.site-krasota-i-blazhenstvo .price-row{padding:15px 6px;border-bottom:1px solid var(--line)}
+body.site-krasota-i-blazhenstvo .price-row:hover{padding-left:6px}
+body.site-krasota-i-blazhenstvo .pr-name{font-family:var(--font-display);font-size:19px;font-weight:500;line-height:1.3}
+body.site-krasota-i-blazhenstvo .pr-price{font-family:var(--font-display);font-weight:500;font-size:20px;color:var(--ink)}
+
+/* калькулятор — без фоновой полосы */
+body.site-krasota-i-blazhenstvo .calc-section{background:transparent}
+body.site-krasota-i-blazhenstvo .calc-item{border-radius:26px;background:rgba(255,250,247,.68);border:1px solid var(--line)}
+body.site-krasota-i-blazhenstvo .ci-box{border-radius:50%}
+body.site-krasota-i-blazhenstvo .calc-card{border-radius:36px}
+
+/* галерея — органические кадры */
+body.site-krasota-i-blazhenstvo .gal{gap:clamp(12px,1.5vw,20px)}
+body.site-krasota-i-blazhenstvo .gal-item{border-radius:28px}
+body.site-krasota-i-blazhenstvo .gal-item:nth-child(3n+2){border-radius:72px 24px 72px 24px}
+body.site-krasota-i-blazhenstvo .gal-item:nth-child(3n+3){border-radius:24px 72px 24px 72px}
+
+/* отзывы — цитаты в курсиве */
+body.site-krasota-i-blazhenstvo .reviews-section{background:transparent}
+body.site-krasota-i-blazhenstvo .review{border-radius:30px;background:rgba(255,250,247,.68);border:1px solid var(--line);box-shadow:none}
+body.site-krasota-i-blazhenstvo .review p{font-family:var(--font-display);font-size:21px;line-height:1.45;font-style:italic}
+body.site-krasota-i-blazhenstvo .rail-btn{border:0;background:rgba(255,250,247,.75)}
+body.site-krasota-i-blazhenstvo .rail-dot.is-on{background:var(--accent-deep)}
+
+/* FAQ — без коробок, тонкие линейки */
+body.site-krasota-i-blazhenstvo .faq-aside .sec-head{text-align:left;margin-bottom:22px}
+body.site-krasota-i-blazhenstvo .faq-aside .eyebrow{justify-content:flex-start}
+body.site-krasota-i-blazhenstvo .faq-aside-note{border-radius:28px;background:rgba(255,250,247,.68);border:1px solid var(--line)}
+body.site-krasota-i-blazhenstvo .acc{border-top:0}
+body.site-krasota-i-blazhenstvo .acc-item{border-bottom:1px solid var(--line)}
+body.site-krasota-i-blazhenstvo .acc-q{font-family:var(--font-display);font-size:clamp(1.25rem,1.85vw,1.62rem);font-weight:500;padding:23px 2px}
+body.site-krasota-i-blazhenstvo .acc-q:hover{padding-left:6px}
+body.site-krasota-i-blazhenstvo .acc-ico{border:0;background:rgba(255,250,247,.8)}
+
+/* запись — мягкая карточка */
+body.site-krasota-i-blazhenstvo .form-card{border-radius:36px;background:rgba(255,250,247,.74);border:1px solid var(--line);box-shadow:0 50px 80px -64px rgba(47,27,33,.4);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+body.site-krasota-i-blazhenstvo .input{border-radius:20px;background:#fff;border-color:var(--line)}
+body.site-krasota-i-blazhenstvo .chip{border-color:var(--line-strong)}
+body.site-krasota-i-blazhenstvo .c-row{border-bottom:1px solid var(--line)}
+
+/* подвал */
+body.site-krasota-i-blazhenstvo .site-footer{border-radius:48px 48px 0 0;background:#32201F}
+body.site-krasota-i-blazhenstvo .foot-mark{font-family:var(--font-display);font-style:italic;font-weight:400;letter-spacing:.01em}
+
+@media (max-width:640px){
+  body.site-krasota-i-blazhenstvo .section{padding:64px 0}
+  body.site-krasota-i-blazhenstvo .faq-aside .sec-head{text-align:left}
+  body.site-krasota-i-blazhenstvo .am-main{border-radius:140px 140px 24px 24px}
+}
